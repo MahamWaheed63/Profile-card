@@ -1,11 +1,11 @@
 ## Profile-card
 A simple and clean profile card created using HTML and CSS.
 
-#About the Project
+##About the Project
 
 This project is a profile card that displays a profile picture, name, student status, description, and a Follow button.
 
-#Features
+##Features
 
 - Profile picture
 - Name and role
@@ -14,7 +14,7 @@ This project is a profile card that displays a profile picture, name, student st
 - Clean card design
 - Responsive layout
 
-#Technologies Used
+##Technologies Used
 
 - HTML5
 - CSS3
